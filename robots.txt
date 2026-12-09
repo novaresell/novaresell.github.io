@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://novaresell.github.io/sitemap.xml
+Sitemap: https://novaresell.github.io/nova-resell/sitemap.xml
